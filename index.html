@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow – Tanulás-tervező</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>StudyFlow</h1>
+    <div class="timer" id="timer">25:00</div>
+    <div class="controls">
+      <button onclick="startTimer()">Indítás</button>
+      <button onclick="pauseTimer()">Szünet</button>
+      <button onclick="resetTimer()">Nullázás</button>
+    </div>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Új egyetemi feladat...">
+      <button onclick="addTask()">+</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
